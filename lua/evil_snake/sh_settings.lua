@@ -195,6 +195,10 @@ function EvilSnake.Color()
 	return EvilSnake.Settings:Color("color")
 end
 
+-- The egg's radius: its model (entities/evil_snake_egg) is 48 across, origin at its centre. Here so the
+-- snake laying it (entities/evil_snake/sv_eggs.lua) reads the same number.
+EvilSnake.EGG_RADIUS = 24
+
 -- Living snakes, not counting corpses (killed ones and stillborn ones from broken eggs).
 function EvilSnake.Population()
 	local n = 0
